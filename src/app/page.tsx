@@ -135,13 +135,13 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 01 하는 일 */}
+        {/* 01 워커홀릭 */}
         <section id="work" className="section" aria-labelledby="work-title">
           <div className="container work-grid">
             <div>
               <p className="section-no">01</p>
               <h2 id="work-title" className="section-title">
-                하는 일
+                워커홀릭
               </h2>
               <p className="work-lead">
                 안녕하세요. 부산에서 이혼·형사·학폭 사건을 다루는 변경민
