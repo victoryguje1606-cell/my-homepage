@@ -260,12 +260,12 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 03 좋아하는 것 */}
+        {/* 03 소확행 */}
         <section id="hobbies" className="section" aria-labelledby="hobbies-title">
           <div className="container">
             <p className="section-no">03</p>
             <h2 id="hobbies-title" className="section-title">
-              좋아하는 것
+              소확행
             </h2>
 
             <div className="qa">
@@ -282,7 +282,7 @@ export default function Home() {
               </p>
             </div>
 
-            <ul className="favorites" aria-label="좋아하는 것 목록">
+            <ul className="favorites" aria-label="소확행 목록">
               {favorites.map(({ label, Illustration }) => (
                 <li key={label} className="favorite">
                   <Illustration className="favorite-art" />
