@@ -293,7 +293,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 04 가족 */}
+        {/* 04 가족과 함께 */}
         <section
           id="family"
           className="section section--family"
@@ -302,7 +302,7 @@ export default function Home() {
           <div className="container">
             <p className="section-no">04</p>
             <h2 id="family-title" className="section-title">
-              가족
+              가족과 함께
             </h2>
 
             <p className="question">
