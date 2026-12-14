@@ -13,8 +13,8 @@ import {
 } from "./hobby-illustrations";
 
 const navItems = [
-  { href: "#work", label: "하는 일" },
-  { href: "#hobbies", label: "취미" },
+  { href: "#work", label: "워커홀릭" },
+  { href: "#hobbies", label: "소확행" },
   { href: "#family", label: "가족" },
   { href: "#firm", label: "구제" },
 ];
