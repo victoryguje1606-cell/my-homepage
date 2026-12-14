@@ -19,7 +19,7 @@ const notoSansKr = Noto_Sans_KR({
 });
 
 export const metadata: Metadata = {
-  title: "변경민 | 변호사와 두 딸의 엄마",
+  title: "수퍼로이어 & 딸둘 수퍼맘의 홈페이지",
   description:
     "부산에서 이혼·형사·학폭 사건을 다루는 법무법인 구제 대표변호사 변경민의 홈페이지입니다.",
 };
