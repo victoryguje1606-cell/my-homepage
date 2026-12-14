@@ -19,7 +19,16 @@ const navItems = [
   { href: "#firm", label: "구제" },
 ];
 
-const firmAreas = ["이혼", "재산분할", "상간소송", "형사", "학폭"];
+const firmAreas = [
+  "이혼",
+  "위자료",
+  "재산분할",
+  "양육권",
+  "상간소",
+  "상속",
+  "형사",
+  "학폭",
+];
 
 const practiceAreas = ["이혼", "형사"];
 
